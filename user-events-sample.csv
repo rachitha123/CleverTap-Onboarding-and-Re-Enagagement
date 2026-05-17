@@ -1,0 +1,33 @@
+UserID,EventName,Timestamp,Platform,Country,City,OrderValue,Cuisine,AppVersion
+USR001,App Installed,2024-01-05 09:15:00,Android,India,Bangalore,,, 3.2.1
+USR001,App Opened,2024-01-05 09:16:00,Android,India,Bangalore,,,3.2.1
+USR001,Product Viewed,2024-01-05 09:20:00,Android,India,Bangalore,,South Indian,3.2.1
+USR001,Order Placed,2024-01-05 09:45:00,Android,India,Bangalore,350,South Indian,3.2.1
+USR002,App Installed,2024-01-06 11:00:00,iOS,India,Mumbai,,,3.2.1
+USR002,App Opened,2024-01-06 11:01:00,iOS,India,Mumbai,,,3.2.1
+USR002,App Opened,2024-01-08 14:30:00,iOS,India,Mumbai,,,3.2.1
+USR003,App Installed,2024-01-07 08:45:00,Android,India,Chennai,,,3.2.1
+USR003,App Opened,2024-01-07 08:46:00,Android,India,Chennai,,,3.2.1
+USR003,Product Viewed,2024-01-07 09:00:00,Android,India,Chennai,,North Indian,3.2.1
+USR004,App Installed,2023-11-10 10:00:00,iOS,India,Hyderabad,,,3.1.0
+USR004,App Opened,2023-11-10 10:05:00,iOS,India,Hyderabad,,,3.1.0
+USR004,Order Placed,2023-11-11 13:20:00,iOS,India,Hyderabad,520,Chinese,3.1.0
+USR004,Order Placed,2023-11-20 19:00:00,iOS,India,Hyderabad,410,Chinese,3.1.0
+USR005,App Installed,2023-10-01 07:30:00,Android,India,Pune,,,3.0.5
+USR005,App Opened,2023-10-01 07:31:00,Android,India,Pune,,,3.0.5
+USR005,Order Placed,2023-10-05 12:00:00,Android,India,Pune,290,Fast Food,3.0.5
+USR006,App Installed,2024-01-08 16:20:00,iOS,India,Delhi,,,3.2.1
+USR006,App Opened,2024-01-08 16:21:00,iOS,India,Delhi,,,3.2.1
+USR007,App Installed,2023-12-01 09:00:00,Android,India,Bangalore,,,3.1.5
+USR007,App Opened,2023-12-01 09:01:00,Android,India,Bangalore,,,3.1.5
+USR007,Order Placed,2023-12-03 20:15:00,Android,India,Bangalore,675,Pizza,3.1.5
+USR008,App Installed,2023-09-15 11:30:00,iOS,India,Mumbai,,,2.9.0
+USR008,App Opened,2023-09-15 11:31:00,iOS,India,Mumbai,,,2.9.0
+USR008,Order Placed,2023-09-16 18:00:00,iOS,India,Mumbai,480,South Indian,2.9.0
+USR009,App Installed,2024-01-10 14:00:00,Android,India,Kolkata,,,3.2.1
+USR009,App Opened,2024-01-10 14:01:00,Android,India,Kolkata,,,3.2.1
+USR009,Product Viewed,2024-01-10 14:10:00,Android,India,Kolkata,,Biryani,3.2.1
+USR009,Order Placed,2024-01-10 14:30:00,Android,India,Kolkata,550,Biryani,3.2.1
+USR010,App Installed,2023-08-20 08:00:00,iOS,India,Chennai,,,2.8.5
+USR010,App Opened,2023-08-20 08:01:00,iOS,India,Chennai,,,2.8.5
+USR010,Order Placed,2023-08-22 13:45:00,iOS,India,Chennai,310,South Indian,2.8.5
